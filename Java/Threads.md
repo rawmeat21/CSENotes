@@ -298,3 +298,5 @@ Concept of thread join()- When called on a parent thread, it pauses the parent t
 ![Pasted image 20260430192000](../assets/Pasted%20image%2020260430192000.png)
 
 
+This is just an introduction. For more information, see the notes on 'Concurrency and Parallelism'.
+

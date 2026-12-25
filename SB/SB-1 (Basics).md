@@ -1,4 +1,3 @@
-
 ## What Is Spring?
 
 Spring framework provides infrastructure support for developing Java applications.
@@ -14,8 +13,6 @@ SB already has Tomcat server (no need to install)
 SpringApplication.run()- start application (SB configures the embedded web server and other things, no need to do them manually)
 
 Bean- reusable object (once created, can be used anywhere in codebase)
-
-
 
 ![[2026-06-05_18-02-28.png]]
 
@@ -82,8 +79,6 @@ the .original file just has the compiled code
 
 
 ## Springboot internal working
-
-
 
 1) **IOC (inversion of control)**: It is possible to let SB handle object creation 
 when we wanted to create object A, we did A a=new A() but we can make SB do this, hence we are inverting the control to SB. Object creation is being externalised to SB 

@@ -44,7 +44,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SB/0. Prologue.md",
+                "file": "SB/Guide to Apache Maven.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -52,7 +52,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "0. Prologue"
+              "title": "Guide to Apache Maven"
             }
           }
         ],
@@ -242,25 +242,26 @@
   },
   "active": "a362d8a4ebc964b7",
   "lastOpenFiles": [
+    "assets/Pasted image 20261225113411.png",
+    "assets/Pasted image 20261225113249.png",
+    "assets/Pasted image 20261225111353.png",
+    "assets/Pasted image 20261225102022.png",
+    "assets/Pasted image 20261225095823.png",
+    "assets/Pasted image 20261225094945.png",
+    "SB/SB-1 (Basics).md",
+    "SB/Guide to Apache Maven.md",
+    "SB/0. Prologue.md",
     "assets/Pasted image 20261224225356.png",
     "assets/Pasted image 20261224225009.png",
     "assets/Pasted image 20261224224245.png",
     "assets/Pasted image 20261224154607.png",
     "assets/Pasted image 20261224153708.png",
-    "SB/SB-1 (Basics).md",
-    "SB/0. Prologue.md",
     "SB/SB-5 (Adding users).md",
     "SB/SB-4 (Lombok).md",
     "SB/SB-4 (Handling status codes).md",
     "SB/SB-3 (Work with databases).md",
     "SB/SB-2 (Databases).md",
     "GenAI/3. LangChain - Models.md",
-    "assets/Pasted image 20261224145209.png",
-    "assets/Pasted image 20261224144532.png",
-    "assets/Pasted image 20261224143141.png",
-    "assets/Pasted image 20261224143002.png",
-    "assets/Pasted image 20261224142759.png",
-    "assets/Pasted image 20261224142506.png",
     "GenAI/2. LangChain.md",
     "GenAI/README.md",
     "Agentic Systems/2. LLMs.md",
@@ -280,7 +281,6 @@
     "Java/CCh streams.md",
     "Java/CCh currying.md",
     "Java/CCh lambda expressions.md",
-    "Java/Streams IMP functions.md",
     "ASM/Untitled",
     "Principle of programming languages",
     "Ricing",

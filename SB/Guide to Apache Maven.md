@@ -10,7 +10,7 @@ Advantages:
 
 - Allows sharing of java code easily.
 - Allows use of external libraries. (Difference between a library and application? - libraries do not contain executable code)
-	Note: When you create a jar file, it doesn't include the external jar files IF you're making a library. It will contain a special file to specify the dependencies. If you're creating an application, it will be self contained, ie, it will contain all jar dependencies. 
+	Note: When you create a jar file, it doesn't include the external jar files IF you're making a library. It will contain a special file (`pom.xml`) to specify the dependencies. If you're creating an application, it will be self contained, ie, it will contain all jar dependencies. 
 
 ![](../assets/Pasted%20image%2020261225095823.png)
 
@@ -35,7 +35,7 @@ Maven does the following:
 - Maintains a standard folder structure
 - Helps compiling java code
 - Creates JAR files
-- Download dependencies
+- Downloads dependencies
 
 Maven maintains the following folder structure:
 
@@ -161,9 +161,14 @@ In Maven, external dependencies (the downloaded `.jar` files) are **not** stored
 
 They are nested by `groupId` / `artifactId` / `version` (e.g., `spring-boot-starter-web` sits under `~/.m2/repository/org/springframework/boot/spring-boot-starter-web/<version>/`).
 
+Take a look at this:
+
 ![](../assets/Pasted%20image%2020261225111353.png)
 
 This folder structure actually means the dependency has dependencies.
+
+
+### Inheritance in `pom.xml`?
 
 pom.xml supports inheritance. Every pom.xml file inherits from the super pom.
 
@@ -180,7 +185,7 @@ This is done because pom files actually contain more information than you think 
 
 For example, 
 
-```
+```xml
   <repositories>
     <repository>
       <snapshots>
@@ -202,13 +207,14 @@ Maven actually uses these kind of repositories:
 
 - Central repository
 - Local repository (cached dependencies under `~/.m2/repository/`). This is why build is slow the first time.
-- Other remote repositories:
+- Other remote repositories
 
 	Edit your pom.xml to add one:
 	
 	![](../assets/Pasted%20image%2020261225113249.png)
 
 
+Complete flow:
 
 ![](../assets/Pasted%20image%2020261225113411.png)
 
@@ -250,4 +256,5 @@ You can also chain commands. For example, a popular command is:
 This cleans, then installs.
 
 
-	
+Sources: https://www.youtube.com/watch?v=N2EXGMJVwUU&list=PLEYgx5hMdopw&index=3, Gemini Helium
+

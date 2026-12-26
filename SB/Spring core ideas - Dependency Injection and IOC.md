@@ -907,7 +907,7 @@ In this case, the name of bean = name of the methods.
 
 Also, also, also, what if you have set up `@Component` on an object AND have a `@Bean` method for it? - The `@Bean` method is given priority in this case. Only 1 object is created.
 
-Whew.
+Whew. That was fucking long.
 
 
 Sources: https://www.youtube.com/watch?v=Az9tIgCdaRU&list=PLEYgx5hMdopw&index=6, Gemini Helium

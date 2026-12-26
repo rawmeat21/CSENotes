@@ -1,0 +1,17 @@
+/* Fix dim comments & Java annotations in Reading View (Prism.js) */
+.markdown-rendered code .token.comment,
+.markdown-rendered code .token.prolog,
+.markdown-rendered code .token.doctype,
+.markdown-rendered code .token.cdata,
+.markdown-rendered code .token.annotation,
+.markdown-rendered code .token.meta {
+    color: #9e9e9e !important; /* Adjust hex to taste, e.g. #a8b2c1 or #88c0d0 */
+    font-style: italic;
+}
+
+/* Fix dim comments & annotations in Live Preview / Editing View (CodeMirror 6) */
+.cm-s-obsidian .cm-comment,
+.cm-s-obsidian .cm-meta {
+    color: #9e9e9e !important;
+    font-style: italic;
+}

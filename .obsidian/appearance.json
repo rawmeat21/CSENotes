@@ -1,5 +1,8 @@
 {
   "cssTheme": "mono black (monochrome, charcoal)",
   "theme": "obsidian",
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "bright-code-comments"
+  ]
 }

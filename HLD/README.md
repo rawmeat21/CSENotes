@@ -1,1 +1,1 @@
-Actually, I haven't decided what to write here yet lol.
+I aim for this to be a structured and in-depth guide to HLD concepts. 

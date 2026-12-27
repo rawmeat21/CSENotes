@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HLD/7. Load balancing algorithms.md",
+                "file": "HLD/Basics.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -69,11 +69,45 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "7. Load balancing algorithms"
+              "title": "Basics"
+            }
+          },
+          {
+            "id": "92a8c31f0df068a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SB/3. Spring core ideas - Circular dependency.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "3. Spring core ideas - Circular dependency"
+            }
+          },
+          {
+            "id": "93465ff4fd57d5e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SB/2. Spring core ideas - Dependency Injection and IOC.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2. Spring core ideas - Dependency Injection and IOC"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -257,44 +291,44 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "7209f91c6cfe1797",
+  "active": "92a8c31f0df068a5",
   "lastOpenFiles": [
+    "assets/Pasted image 20261227155408.png",
+    "assets/Pasted image 20261227155404.png",
+    "SB/2. Spring core ideas - Dependency Injection and IOC.md",
+    "SB/3. Spring core ideas - Circular dependency.md",
+    "assets/Pasted image 20261227150535.png",
+    "SB/1. Guide to Apache Maven.md",
+    "SB/IOC.md",
+    "HLD/Basics.md",
+    "HLD/7. Load balancing algorithms.md",
+    "HLD/6. Introduction to load balancing.md",
+    "HLD/1. IO Multiplexing.md",
+    "HLD/2. HTTP 1.1 vs HTTP 2 vs HTTP 3.md",
+    "HLD/4. TCP Congestion control.md",
+    "HLD/3. TCP Flow control.md",
     "assets/Pasted image 20261227141550.png",
     "assets/Pasted image 20261227141518.png",
     "assets/Pasted image 20261227140642.png",
     "assets/Pasted image 20261227135524.png",
     "assets/Pasted image 20261227135408.png",
     "assets/Pasted image 20261227135331.png",
-    "HLD/6. Introduction to load balancing.md",
-    "HLD/7. Load balancing algorithms.md",
     "assets/Pasted image 20261227124646.png",
     "assets/Pasted image 20261227123902.png",
-    "assets/Pasted image 20261227121208.png",
-    "assets/Pasted image 20261227111858.png",
     "Go/Structs.md",
-    "assets/Pasted image 20261227015004.png",
     "CN/HTTP and HTTPs(ecure).md",
     "HLD/5. Vertical scaling vs Horizontal scaling.md",
-    "HLD/Basics.md",
     "HLD/DS - Replication (or Redundancy).md",
-    "HLD/2. HTTP 1.1 vs HTTP 2 vs HTTP 3.md",
-    "HLD/3. TCP Flow control.md",
-    "HLD/4. TCP Congestion control.md",
     "HLD/0. Prerequisites.md",
-    "HLD/1. IO Multiplexing.md",
     "HLD/README.md",
     "Concurrency and Parallelism/4. Thread communication.md",
     "Concurrency and Parallelism/3. Problems in multithreading and how to fix them.md",
     "EVS.md",
-    "SB/Spring core ideas - Dependency Injection and IOC.md",
-    "SB/IOC.md",
     "SB/0. Prologue.md",
-    "SB/Guide to Apache Maven.md",
     "GenAI/3. LangChain - Models.md",
     "GenAI/4. LangChain - Prompts.md",
     "SB/SB-1 (Basics).md",
     "SB/SB-5 (Adding users).md",
-    "SB/SB-4 (Lombok).md",
     "GenAI",
     "Concurrency and Parallelism",
     "Agentic Systems",

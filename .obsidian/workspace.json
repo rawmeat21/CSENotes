@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "6e9f3c3682634285",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Java/PPL PYQs.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "PPL PYQs"
-            }
-          },
-          {
             "id": "a9a2f01e163fa456",
             "type": "leaf",
             "state": {
@@ -39,41 +25,24 @@
             }
           },
           {
-            "id": "a362d8a4ebc964b7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CN/HTTP and HTTPs(ecure).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "HTTP and HTTPs(ecure)"
-            }
-          },
-          {
-            "id": "7209f91c6cfe1797",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "HLD/Basics.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Basics"
-            }
-          },
-          {
             "id": "92a8c31f0df068a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SB/4. Spring Core Ideas - Bean scopes.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "4. Spring Core Ideas - Bean scopes"
+            }
+          },
+          {
+            "id": "8a3007d87016b329",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -88,26 +57,9 @@
               "icon": "lucide-file",
               "title": "3. Spring core ideas - Circular dependency"
             }
-          },
-          {
-            "id": "93465ff4fd57d5e7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "SB/2. Spring core ideas - Dependency Injection and IOC.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "2. Spring core ideas - Dependency Injection and IOC"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -293,14 +245,16 @@
   },
   "active": "92a8c31f0df068a5",
   "lastOpenFiles": [
+    "SB/3. Spring core ideas - Circular dependency.md",
+    "SB/4. Spring Core Ideas - Bean scopes.md",
+    "assets/Pasted image 20261227180251.png",
+    "HLD/Basics.md",
     "assets/Pasted image 20261227155408.png",
     "assets/Pasted image 20261227155404.png",
     "SB/2. Spring core ideas - Dependency Injection and IOC.md",
-    "SB/3. Spring core ideas - Circular dependency.md",
     "assets/Pasted image 20261227150535.png",
     "SB/1. Guide to Apache Maven.md",
     "SB/IOC.md",
-    "HLD/Basics.md",
     "HLD/7. Load balancing algorithms.md",
     "HLD/6. Introduction to load balancing.md",
     "HLD/1. IO Multiplexing.md",
@@ -313,8 +267,6 @@
     "assets/Pasted image 20261227135524.png",
     "assets/Pasted image 20261227135408.png",
     "assets/Pasted image 20261227135331.png",
-    "assets/Pasted image 20261227124646.png",
-    "assets/Pasted image 20261227123902.png",
     "Go/Structs.md",
     "CN/HTTP and HTTPs(ecure).md",
     "HLD/5. Vertical scaling vs Horizontal scaling.md",
@@ -328,7 +280,6 @@
     "GenAI/3. LangChain - Models.md",
     "GenAI/4. LangChain - Prompts.md",
     "SB/SB-1 (Basics).md",
-    "SB/SB-5 (Adding users).md",
     "GenAI",
     "Concurrency and Parallelism",
     "Agentic Systems",

@@ -15,7 +15,7 @@ Every network endpoint is an `IP:port` pair on both sides. When your phone makes
 
 **HTTP (Hypertext Transfer Protocol)** is the foundational protocol used on the World Wide Web to enable communication between clients (like web browsers) and servers. It is an application-layer protocol that defines the rules and methods for exchange of data over the internet. It facilitates the exchange of information in a structured and standardized manner. HTTPS (Hypertext Transfer Protocol Secure) is a more secure version of HTTP.
 
-
+![](../assets/Pasted%20image%2020261226214015.png)
 ### HTTP is not used, why?
 
 Standard HTTP has a major security flaw: **all data transmitted using the HTTP protocol is unencrypted**. This means that sensitive information, such as passwords and credit card details, can be intercepted by hackers while it travels across the public internet. The sensitive information is transferred in plain text which is not secure. As a result, using standard HTTP to exchange sensitive data can put your personal information at risk.
@@ -30,6 +30,8 @@ The process of transforming easily readable (plaintext) information into indecip
 
 
 ### How HTTPs encrypts data
+
+![](../assets/Pasted%20image%2020261226214037.png)
 
 Secure HTTP achieves data protection through encryption algorithms that scramble the data during transmission. 
 

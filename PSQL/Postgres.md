@@ -1,63 +1,220 @@
 
+```postgresql
 CREATE DATABASE dbname;
+```
 
 # Connect to database
 
+```
 \c dbname
+```
 
+```postgresql
 psql -h hostname(localhost) -p 5432 -U username 
+```
 
-![Pasted image 20260604213004](../assets/Pasted%20image%2020260604213004.png)
 
-![Pasted image 20260604213018](../assets/Pasted%20image%2020260604213018.png)
+## Create tables
 
-![Pasted image 20260604213558](../assets/Pasted%20image%2020260604213558.png)
+```sql
+CREATE TABLE table_name (
+    Column name + data type + constraints if any
+)
+```
 
-![Pasted image 20260604213632](../assets/Pasted%20image%2020260604213632.png)
+```sql
+CREATE TABLE person (
+    id int,
+    first_name VARCHAR(50),
+    last_name VARCHAR(50),
+    gender VARCHAR(6),
+    date_of_birth TIMESTAMP,
+)
+```
 
-BIGSERIAL increments itself
+Multiline commands are allowed:
 
-![Pasted image 20260604213933](../assets/Pasted%20image%2020260604213933.png)
+```
+test=# CREATE TABLE person (
+test(#   id INT,
+test(#   first_name VARCHAR(50),
+test(#   last_name VARCHAR(50),
+test(#   gender VARCHAR(7),
+test(#   date_of_birth DATE );
+CREATE TABLE
+```
 
-![Pasted image 20260604214001](../assets/Pasted%20image%2020260604214001.png)
 
-whats person_id_seq? - Its due to bigserial, its not a table, its a sequence
+**`\d`** -> Lists all tables, views, sequences, and materialized views in the current schema (by default, `public`):
 
-## How to insert
+```
+test=# \d
+         List of relations
+ Schema |  Name  | Type  |   Owner    
+--------+--------+-------+------------
+ public | person | table | amigoscode
+(1 row)
+```
+
+
+**`\d table_name`**: Shows the schema definition for that specific table: its columns, data types, collation, nullability, default values, indexes, and constraints:
+
+```
+
+test=# \d person
+                           Table "public.person"
+    Column     |          Type          | Collation | Nullable | Default 
+---------------+------------------------+-----------+----------+---------
+ id            | integer                |           |          | 
+ first_name    | character varying(50)  |           |          | 
+ last_name     | character varying(50)  |           |          | 
+ gender        | character varying(7)   |           |          | 
+ date_of_birth | date                   |           |          | 
+
+test=# 
+```
+
+
+Modified `person` table:
+```sql
+CREATE TABLE person (
+    id BIGSERIAL NOT NULL PRIMARY KEY,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50) NOT NULL,
+    gender VARCHAR(5) NOT NULL,
+    date_of_birth DATE NOT NULL,
+)
+```
+`BIGSERIAL` increments itself. It starts from `1`.
+
+
+```
+test=# \d
+             List of relations
+ Schema |     Name      |   Type   |   Owner    
+--------+---------------+----------+------------
+ public | person        | table    | amigoscode
+ public | person_id_seq | sequence | amigoscode
+(2 rows)
+```
+
+whats `person_id_seq`? - Its due to bigserial, its not a table, its a sequence
+
+
+## How to insert into your table
 
 ![Pasted image 20260604214131](../assets/Pasted%20image%2020260604214131.png)
 
+```sql
+INSERT INTO person (first_name,last_name, gender, date_of_birth) VALUES ('Anne', 'Smith', 'FEMALE', DATE '1988-01-09');
+```
+
+Add another: 
+```sql
+INSERT INTO person (
+    first_name,
+    last_name,
+    gender,
+    date_of_birth,
+    email)
+VALUES ('Jake', 'Jones', 'MALE', DATE '1990-01-10', 'jake@gmail.com');
+```
+
 ![Pasted image 20260604214222](../assets/Pasted%20image%2020260604214222.png)
 
-![Pasted image 20260604215021](../assets/Pasted%20image%2020260604215021.png)
+
+Run from file:
 
 ![Pasted image 20260604224405](../assets/Pasted%20image%2020260604224405.png)
-run from file
 
-![Pasted image 20260604224456](../assets/Pasted%20image%2020260604224456.png)
-Select tuples
 
-![Pasted image 20260604224544](../assets/Pasted%20image%2020260604224544.png)
+## Select tuples
 
-![Pasted image 20260604224738](../assets/Pasted%20image%2020260604224738.png)
+```
+test=# SELECT * FROM person;
+
+ id | first_name | last_name | gender | date_of_birth |     email      
+----+------------+-----------+--------+---------------+----------------
+  1 | Anne       | Smith     | FEMALE | 1988-01-09    | 
+  2 | Jake       | Jones     | MALE   | 1990-12-31    | jake@gmail.com
+(2 rows)
+
+```
+
+```
+test=# SELECT first_name, last_name FROM person;
+ first_name | last_name 
+------------+-----------
+ Anne       | Smith
+ Jake       | Jones
+(2 rows)
+```
+
+
+#### Using `ORDER BY`
+
+```
+SELECT * FROM person ORDER BY country_of_birth;
+SELECT * FROM person ORDER BY country_of_birth ASC;
+SELECT * FROM person ORDER BY country_of_birth DESC;
+SELECT * FROM person ORDER BY id DESC;
+SELECT * FROM person ORDER BY id;
+SELECT * FROM person ORDER BY ;
+```
+
+**`ORDER BY`**
+`ORDER BY` sorts the result set of a query based on one or more columns (or expressions).
+
+* **Default direction:** Ascending (`ASC`). Writing `ORDER BY id` is equivalent to `ORDER BY id ASC`.
+* **Descending:** Use `DESC` to reverse the sort order (highest to lowest, Z to A, newest to oldest).
+* **Multiple columns:** You can pass a comma-separated list (e.g., `ORDER BY country_of_birth ASC, id DESC`) to break ties using subsequent columns.
+* **`NULL` placement:** In PostgreSQL, `NULL` values sort last by default in `ASC` order and first in `DESC` order. You can override this with `NULLS FIRST` or `NULLS LAST`.
 
  ![Pasted image 20260604224756](../assets/Pasted%20image%2020260604224756.png)
+ 
  (id decreasing)
 
-![Pasted image 20260604225001](../assets/Pasted%20image%2020260604225001.png)
+
+#### Using `DISTINCT`
+
+Get distinct rows:
+
+```sql
+SELECT DISTINCT country_of_birth FROM person ORDER BY country_of_birth;
+```
+
 
 ![Pasted image 20260604225013](../assets/Pasted%20image%2020260604225013.png)
 
 
-![Pasted image 20260604230250](../assets/Pasted%20image%2020260604230250.png)
+#### Using `WHERE`
+
+```sql
+SELECT * FROM person WHERE gender = 'Female'
+```
 
 ![Pasted image 20260604230310](../assets/Pasted%20image%2020260604230310.png)
 
-![Pasted image 20260604230347](../assets/Pasted%20image%2020260604230347.png)
+Other examples:
 
-![Pasted image 20260604230356](../assets/Pasted%20image%2020260604230356.png)
+```sql
+SELECT * FROM person WHERE gender = 'Female';
+SELECT * FROM person WHERE gender = 'Male';
 
-![Pasted image 20260604230415](../assets/Pasted%20image%2020260604230415.png)
+SELECT * FROM person WHERE gender = 'Male' AND country_of_birth = 'Poland';
+SELECT * FROM person WHERE country_of_birth = 'Poland' OR country_of_birth = 'China';
+SELECT * FROM person WHERE NOT gender = 'Male';
+
+-- Combining AND, OR, and parentheses for precedence (AND binds tighter than OR)
+SELECT * FROM person WHERE gender = 'Male' AND (country_of_birth = 'Poland' OR country_of_birth = 'China');
+
+-- IN: Shorthand for multiple OR conditions on the same column
+SELECT * FROM person WHERE country_of_birth IN ('Poland', 'China', 'Brazil');
+
+-- Inequality (<> or !=)
+SELECT * FROM person WHERE gender <> 'Female';
+```
+
 
 ![Pasted image 20260604230538](../assets/Pasted%20image%2020260604230538.png)
 
@@ -67,49 +224,70 @@ t means true
 
 <> means !=
 
+
+- Use `LIMIT`:
+
+`LIMIT 10` means first 10 rows
+
 ![Pasted image 20260604230824](../assets/Pasted%20image%2020260604230824.png)
-limit 10 means first 10 rows
+
+- `OFFSET`:
+
+`OFFSET 5` starts taking from 6
 
 ![Pasted image 20260604230922](../assets/Pasted%20image%2020260604230922.png)
-Offset 5 starts taking from 6
+
+
+- `FETCH:`
+
+`FETCH` works same as `LIMIT`, infact you should use this
 
 ![Pasted image 20260604231059](../assets/Pasted%20image%2020260604231059.png)
 
-Fetch works same as limit, infact u should use fetch
 
-![Pasted image 20260604231208](../assets/Pasted%20image%2020260604231208.png)
-This is too much work
+- `BETWEEN`:
 
-![Pasted image 20260604231300](../assets/Pasted%20image%2020260604231300.png)
-Use IN
+```sql
+SELECT * FROM person
+WHERE date_of_birth
+BETWEEN DATE '2000-01-01' AND '2015-01-01';
+```
 
-![Pasted image 20260624125829](../assets/Pasted%20image%2020260624125829.png)
+- `LIKE`:
 
+```sql
+SELECT * FROM person;
+SELECT * FROM person;
+SELECT * FROM person WHERE email LIKE '%.com';
+```
 
-![Pasted image 20260604231527](../assets/Pasted%20image%2020260604231527.png)
-Between
-
-![Pasted image 20260605153601](../assets/Pasted%20image%2020260605153601.png)
 ![Pasted image 20260605153642](../assets/Pasted%20image%2020260605153642.png)
 
-% - any number of chars
-_ - single char
-![Pasted image 20260605153728](../assets/Pasted%20image%2020260605153728.png)
+`%` - any number of chars
+`_` - single char
 
-![Pasted image 20260605153739](../assets/Pasted%20image%2020260605153739.png)
 
-![Pasted image 20260605153921](../assets/Pasted%20image%2020260605153921.png)
+- `ILIKE`:
 
 ILIKE ignores case
 
-Group BY
 
-![Pasted image 20260605154038](../assets/Pasted%20image%2020260605154038.png)
+
+#### Using `GROUP BY`
+
+```sql
+SELECT country_of_birth FROM person GROUP BY country_of_birth;
+```
+
 ![Pasted image 20260605154054](../assets/Pasted%20image%2020260605154054.png)
 
 (doesnt work lol)
 
-![Pasted image 20260605154151](../assets/Pasted%20image%2020260605154151.png)
+
+```sql
+SELECT country_of_birth, COUNT(*) FROM person GROUP BY country_of_birth;
+```
+
 ![Pasted image 20260605154159](../assets/Pasted%20image%2020260605154159.png)
 
 ![Pasted image 20260605154220](../assets/Pasted%20image%2020260605154220.png)
